@@ -1,5 +1,5 @@
 Welcome to the Project-XYZ-Requirements wiki!
-**Sample Requirements: Library Management System **
+**Sample Requirements: Library Management System**
  
 **Functional Requirements** 
 • FR01: The system shall allow users to register and log in. 
@@ -10,7 +10,7 @@ Welcome to the Project-XYZ-Requirements wiki!
 • FR06 (optional): The system shall allow users to view their borrowing history. 
 • FR07 (optional): The system shall notify users via email about due dates. 
  
-**Non-Functional Requirements **
+**Non-Functional Requirements**
 • NFR01: The system should be available 99% of the time. 
 • NFR02: The system shall respond to user queries within 2 seconds. 
 • NFR03: The system shall support up to 100 concurrent users. 
